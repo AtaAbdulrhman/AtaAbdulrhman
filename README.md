@@ -27,12 +27,14 @@ I teach real robot arms new skills with imitation learning, and I build the soft
 
 **Robots:** UR3e · UR7e · UR10 · UR12 (Universal Robots)
 
+## 📦 Projects
+
+- **[pi05-on-jetson](https://github.com/AtaAbdulrhman/pi05-on-jetson)**: step-by-step guide to fine-tune π0.5 (LeRobot) in the cloud and run it on an NVIDIA Jetson AGX Orin
+
 ## 🔗 Find me
 
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-ataabdulrhman-FFD21E)](https://huggingface.co/ataabdulrhman)
-<!-- Add your LinkedIn link here:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdurrahman%20Abdullah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-NAME/)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdurrahman%20Abdullah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulrhman-abdullah-atta/)
 
 ## 📈 Now
 
